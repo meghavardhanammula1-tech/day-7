@@ -1,8 +1,8 @@
-# day-7
+ day-7
 matplotlib visuvalization 
-# Matplotlib Visualization in Python
+ Matplotlib Visualization in Python
 
-## Introduction
+ Introduction
 
 Matplotlib is a popular Python library used for data visualization. It helps users create graphs and charts to understand data easily. It is widely used in data analysis, machine learning, scientific research and business analytics.
 
@@ -10,32 +10,32 @@ Pyplot is a module in Matplotlib that provides simple functions to create plots 
 
 ---
 
-# Topics Covered
+ Topics Covered
 
-## 1. Line Chart
+ 1. Line Chart
 A line chart is used to show relationships between two variables using lines connecting data points.
 
-## 2. Bar Chart
+ 2. Bar Chart
 A bar chart represents categorical data using rectangular bars with different heights.
 
-## 3. Histogram
+ 3. Histogram
 A histogram shows the frequency distribution of numerical data.
 
-## 4. Scatter Plot
+ 4. Scatter Plot
 A scatter plot displays relationships between two variables using points.
 
-## 5. Pie Chart
+ 5. Pie Chart
 A pie chart is a circular graph used to represent data as percentages or proportions.
 
-## 6. Box Plot
+ 6. Box Plot
 A box plot is used to display the distribution of data based on minimum, maximum, median and quartiles.
 
-## 7. Heatmap
+ 7. Heatmap
 A heatmap is a graphical representation of data where values are represented using colors. It helps visualize patterns and intensity in matrix data.
 
 ---
 
-# Technologies Used
+ Technologies Used
 
 - Python
 - Matplotlib
@@ -45,7 +45,7 @@ A heatmap is a graphical representation of data where values are represented usi
 
 ---
 
-# Applications of Matplotlib
+ Applications of Matplotlib
 
 - Data Analysis
 - Machine Learning
@@ -56,7 +56,7 @@ A heatmap is a graphical representation of data where values are represented usi
 
 ---
 
-# Advantages of Matplotlib
+ Advantages of Matplotlib
 
 - Easy to create charts and graphs
 - Supports multiple visualization types
@@ -67,12 +67,12 @@ A heatmap is a graphical representation of data where values are represented usi
 
 ---
 
-# Conclusion
+ Conclusion
 
 Matplotlib is a powerful and easy-to-use visualization library in Python. It helps users represent data graphically using different charts such as line charts, bar charts, histograms, scatter plots, pie charts, box plots and heatmaps.
 
 ---
 
-# Author
+ Author
 
-Your Name
+ammula meghavardhan
